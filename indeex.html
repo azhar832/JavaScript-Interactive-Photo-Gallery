@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Photo Gallery</title>
+<script src="script.js"></script>
+
+<style>
+
+#image{
+width:500px;
+height:300px;
+border:2px solid black;
+background-size:cover;
+background-position:center;
+text-align:center;
+line-height:300px;
+}
+
+img{
+width:150px;
+margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="image">
+Hover over an image below to display here.
+</div>
+
+<img src="1.jpg" alt="Mountains"
+onmouseover="upDate(this)"
+onmouseout="undo()">
+
+<img src="2.jpg" alt="Lake"
+onmouseover="upDate(this)"
+onmouseout="undo()">
+
+<img src="3.jpg" alt="Forest"
+onmouseover="upDate(this)"
+onmouseout="undo()">
+
+<img src="4.jpg" alt="Sunset"
+onmouseover="upDate(this)"
+onmouseout="undo()">
+
+<img src="5.jpg" alt="Flowers"
+onmouseover="upDate(this)"
+onmouseout="undo()">
+
+</body>
+</html>
